@@ -34,7 +34,9 @@ MongoDB 中文文档翻译工作组
 - 是一个很好的深入学习MongoDB的机会，所有翻译将会有MongoDB原厂技术人员审核
 - 文档页面将会显示翻译者简单信息
 - commit记录会被收录到官方repo
-- MongoDB会邀请参加其主持的Events 
+- MongoDB中文官方社区VIP
+- 贡献突出的可以申请成为MongoDB Master(see http://www.mongodb.org/about/community/masters/)
+
 
  
 
