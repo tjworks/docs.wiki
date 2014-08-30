@@ -23,4 +23,19 @@ MongoDB 中文文档翻译工作组
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 阅读 文档翻译流程
  
+对翻译人员的要求
+===================
+- 对开源软件有热情
+- 熟悉MongoDB
+- 每周可以拿出一部分时间进行文档翻译工作
+
+我为什么要来参与翻译？
+======================
+- 是一个很好的深入学习MongoDB的机会，所有翻译将会有MongoDB原厂技术人员审核
+- 文档页面将会显示翻译者简单信息
+- commit记录会被收录到官方repo
+- MongoDB会邀请参加其主持的Events 
+
+ 
+
  
