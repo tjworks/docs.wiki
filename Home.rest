@@ -21,7 +21,9 @@ MongoDB 中文文档翻译工作组
 - 申请加入QQ群 201425357
 - 提供Github账号
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
-- 阅读 文档翻译流程
+- 管理员开通Github权限
+- 阅读 Get Started 文档 （链接待加）
+- 安装Github 并clone 项目源文件
  
 对翻译人员的要求
 ===================
@@ -37,7 +39,16 @@ MongoDB 中文文档翻译工作组
 - commit记录会被收录到官方repo
 - MongoDB中文官方社区VIP
 
+翻译工作流程
+======================
 
- 
+#) 【翻译者】在Github上领取一个或者多个翻译任务。一个Github Issue就是一个任务 
+#) 【翻译者】对一个任务中包含的一个或几个源文件（restructuredText 格式）直接翻译
+#) 【翻译者】提交翻译过的源文件，系统自动Build HTML并推到测试服务器
+#) 【翻译者】在测试服务器上浏览核对生成的HTML文档
+#) 【翻译者】在任务Issue 上加标签 **translated**
+#) 【审稿者】审阅翻译过的文档，如需修改，移除 **translated** 标签并在Issue的comment里注明。
+#) 【翻译者】如审稿后有修改，则回到步骤2
+#) 【审稿者】在任务Issue上加标签 **reviewed** ，并Close Issue，任务完成
 
- 
+
