@@ -24,7 +24,7 @@ MongoDB 中文文档翻译工作组
 * 谷子
 * ShiNgo
 * 杭州
-
+* Cyrus
 
 
 如何参与
