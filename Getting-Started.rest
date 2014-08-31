@@ -63,3 +63,18 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
 
 5. 到github里面加上一个“translated”标签，用来标记这个文章可以进行到下一步审稿。
  
+
+
+
+如何翻译一个 restructuredText 格式的文本文件
+=========================================
+
+restructuredText格式有很多用来表示格式的特殊字符串（Markup）。翻译的时候要注意不要改动这些字符串以保证生成的文档和英文版的格式一致。下面是一些常见的Markup：
+
+  * `==========`
+  * `----------`
+  * 在 .. 和 :: 中间的内容， 如: `.. default-domain:: mongodb`
+  * 超链接， 如: <http://support.microsoft.com/kb/2731284>
+  * 在两个 tick 符号之间的内容，如: \`auth\` setting中的“auth”
+  * 下划线开头或结尾的单词或短语，如: _manually-create-windows-service
+  * 冒号开头的单词或短句， 如: \:program\:\`mongod.exe\` 
