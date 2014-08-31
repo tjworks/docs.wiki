@@ -24,3 +24,10 @@ MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的
 第二步： 选择翻译任务
 --------------------
 
+* 浏览Github上的待分配翻译任务工单: `open tickets with label 'need-translation', assigned to nobody <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
+
+* 找到合适的工单后，指定assignee为自己
+
+如果你想要翻译的文章已经指定给某人，你可以和其联系
+
+
