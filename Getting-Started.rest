@@ -24,10 +24,29 @@ MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的
 第二步： 选择翻译任务
 --------------------
 
-* 浏览Github上的待分配翻译任务工单: `open tickets with label 'need-translation', assigned to nobody <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
+* 浏览Github上的待分配翻译任务工单: `open tickets with label 'need-translate', assigned to nobody <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
 
 * 找到合适的工单后，指定assignee为自己
 
-如果你想要翻译的文章已经指定给某人，你可以和其联系
+你也可以用下述连接浏览所有工单，如果找到你有兴趣翻译的文章，可以跟工单所有者协商联系重新assign给你。
 
+https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-translate
+
+
+
+第三步： 翻译文档
+--------------------
+
+1. 点击工单里面的URL, 你应该看到所需要翻译的文档页面，例如： http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
+2. 点击文档页面右上角的编辑图标。
+3. 浏览器会打开Github的源文件页面，如：
+https://github.com/mongodb/docs/blob/master/source/tutorial/install-mongodb-on-windows.txt
+4. 从上述页面URL你可以得到文档源文件的位置(master/后面的部分)： source/tutorial/install-mongodb-on-windows.txt
+5. 在你本机的Github项目内找到源文件，用编辑器打开进行翻译
+6. 翻译完成后进行预览
+  * 如果你用的编辑器支持restructuredText，则可以在编辑器里面预览效果。
+  * 你也可以复制文本到一些在线编辑器进行预览，如 http://rst.ninjs.org/
+  * 如果安装了本地生成环境，则使用make html在本地生成最终文档并预览效果。这个是最准确的办法但是也最麻烦
+7. 用Github客户端或命令行commit到Github服务器
+8. 到github里面加上一个“translated”标签
 
