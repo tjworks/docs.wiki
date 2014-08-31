@@ -1,0 +1,8 @@
+哪些翻译任务需要完成？
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* 去往 https://github.com/tjworks/docs/issues
+* 在Labels下拉选项选择 "need-translation"
+* 在Assignee下拉选项选择 "Assigned to nobody"
+* 找到你感兴趣的任务并分配给自己
+
