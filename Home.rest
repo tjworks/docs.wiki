@@ -38,6 +38,7 @@ MongoDB 中文文档翻译工作组
 - 文档页面将会显示翻译者简单信息
 - commit记录会被收录到官方repo
 - MongoDB中文官方社区VIP
+- MongoDB公司有可能提供 goodies!
 
 翻译工作流程
 ======================
