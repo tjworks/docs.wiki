@@ -1,4 +1,4 @@
-总共文章数（不含Reference）： 415
+章节列表（优先级排序）
 --------------------------------
 * Installation  18
 * MongoDB CRUD Operations  33
@@ -12,7 +12,7 @@
 * Release Notes  19
 * Security  57
 
-
+总共文章数目： 415
 
 Installation 18
 ------------------------------------
