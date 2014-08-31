@@ -2,6 +2,9 @@ Ubuntu 14.04
 =========================================
 如果不出意外，下述命令就可以完成文档工具在Ubuntu 14.04上面的安装：
 
+安装MongoDB文档工具
+------------------
+
 ::
 
   sudo apt-get update
@@ -13,3 +16,12 @@ Ubuntu 14.04
   git clone https://github.com/tjworks/docs
   python bootstrap.py
   make html
+
+Web服务器
+---------
+
+::
+
+  sudo apt-get install apache2
+  sudo ln -s ~/docs/build/master_cn/html /var/www/html/manual
+  sudo /etc/init.d/apache2 restart
