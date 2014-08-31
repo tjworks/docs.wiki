@@ -19,7 +19,7 @@ MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的
   git clone git@github.com:tjworks/docs.git
 
 
-你如果不把项目拉到本地，也可以直接在github.com上用浏览器对文档的源文件进行编辑。这点以下会详细说明
+你也可以选择不用Github客户端把项目Clone到本地，下面第三步的4.B 讲述了如何直接在github.com上用浏览器对文档的源文件进行编辑。 
 
 第二步： 选择翻译任务
 --------------------
