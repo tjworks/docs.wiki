@@ -22,7 +22,7 @@ MongoDB 中文文档翻译工作组
 - 提供Github账号
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 管理员开通Github权限
-- 阅读 Get Started 文档 （链接待加）
+- 阅读 新手须知（链接待加）
 - 安装Github 并clone 项目源文件 https://github.com/tjworks/docs
 - 安装设置本地文档编译工具（可选）
  
@@ -54,3 +54,7 @@ MongoDB 中文文档翻译工作组
 #) 【审稿者】在任务Issue上加标签 **reviewed** ，并Close Issue，任务完成
 
 
+其他问题
+=============
+
+请参阅 FAQ_
