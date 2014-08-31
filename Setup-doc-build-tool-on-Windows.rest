@@ -1,1 +1,15 @@
-正在建设中
+1.
+~~~~~~~~~~~~~~~~~~~~~~~~~ 
+* 安装Python 2.7
+* easy_install Sphinx Jinja2 Pygments docutils  PyYAML droopy fabric
+* 安装inkscape(请补充）
+ 
+2. Clone Source
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   `git  clone git@github.com:tjworks/docs.git`
+
+ 或者：
+
+   `git clone https://github.com/tjworks/docs`
+
