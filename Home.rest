@@ -23,7 +23,7 @@ MongoDB 中文文档翻译工作组
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 管理员开通Github权限
 - 阅读 Get Started 文档 （链接待加）
-- 安装Github 并clone 项目源文件
+- 安装Github 并clone 项目源文件 https://github.com/tjworks/docs
 - 安装设置本地文档编译工具（可选）
  
 对翻译人员的要求
