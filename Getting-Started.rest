@@ -56,7 +56,7 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
 4. 场景B： 适用于没有Github客户端或者快速地做一些很小的修改
 
   * 把第3步的URL的这部分： `/mongodb/docs/blob/master`  改成 `tjworks/docs/edit/master_cn/`。 如： https://github.com/tjworks/docs/edit/master_cn/source/tutorial/install-mongodb-on-windows.txt
-  * 在线修改源文件
+  * 打开上述URL并在线修改源文件
   * 把修改过的文件文本复制到一个支持restructuredText的工具或者网站进行预览（如 http://rst.ninjs.org)
   * 预览完后保存修改（这个将自动提交到Github服务器）
  
