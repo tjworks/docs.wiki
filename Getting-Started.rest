@@ -37,14 +37,14 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
 第三步： 翻译文档
 --------------------
 
-1. 点击工单里面的URL, 你应该看到所需要翻译的文档页面，例如： http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
+1. 点击工单里面的URL, 你应该看到所需要翻译的文档页面，例如： http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows.html
 2. 点击文档页面右上角的编辑图标。
-3. 浏览器会打开Github的源文件页面，如：https://github.com/mongodb/docs/blob/master/source/tutorial/install-mongodb-on-windows.txt
+3. 浏览器会打开Github的源文件页面，如：https://github.com/tjworks/docs/blob/master_cn/source/tutorial/install-mongodb-on-windows.txt
 
 4. 场景A： 如果你安装了Github客户端
 
-  * 找到源文件的相对路径（从上述页面URL `master/` 后面的部分)： source/tutorial/install-mongodb-on-windows.txt
-  * 在你本机的Github项目内找到源文件，用编辑软件打开直接进行翻译
+  * 在文件的右上方点击小图标（Open this file in Github For Windows/Mac)
+  * 用编辑软件打开这个源文件直接进行翻译
   * 翻译完成后，预览你的翻译的文本：
 
     - 如果你用的编辑器支持restructuredText，则可以在编辑器里面预览效果。
@@ -54,9 +54,8 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
   * 用Github客户端或命令行commit到Github服务器
 
 4. 场景B： 适用于没有Github客户端或者快速地做一些很小的修改
-
-  * 把第3步的URL的这部分： `/mongodb/docs/blob/master`  改成 `tjworks/docs/edit/master_cn/`。 如： https://github.com/tjworks/docs/edit/master_cn/source/tutorial/install-mongodb-on-windows.txt
-  * 打开上述URL并在线修改源文件
+ 
+  * 点击“编辑” （右上方小笔图标）
   * 把修改过的文件文本复制到一个支持restructuredText的工具或者网站进行预览（如 http://rst.ninjs.org)
   * 预览完后保存修改（这个将自动提交到Github服务器）
  
