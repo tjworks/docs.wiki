@@ -37,7 +37,7 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
 第三步： 翻译文档
 --------------------
 
-1. 点击工单里面的URL, 你应该看到所需要翻译的文档页面，例如： http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows.html
+1. 点击工单里面的URL, 你应该看到所需要翻译的文档页面，例如： http://docs.mongoing.com/manual/tutorial/install-mongodb-on-windows.html
 2. 点击文档页面右上角的编辑图标。
 3. 浏览器会打开Github的源文件页面，如：https://github.com/tjworks/docs/blob/master_cn/source/tutorial/install-mongodb-on-windows.txt
 
