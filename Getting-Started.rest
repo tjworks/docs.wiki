@@ -5,6 +5,8 @@
 第一步： Clone 项目
 --------------------
 
+如果你选择在Github网站上直接编辑文件进行翻译，你可以跳过这一步
+
 MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的文档是基于Markup语言reStructuredText格式编写的。最方便的办法就是把Github的项目拉到本地，对那些reST文本文件进行直接修改。在这里我们假设你已经有github的账号。
 
 * 下载Github客户端 - 访问github.com去下载并安装相应的客户端
@@ -19,7 +21,6 @@ MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的
   git clone git@github.com:tjworks/docs.git
 
 
-你也可以选择不用Github客户端把项目Clone到本地，下面第三步的4.B 讲述了如何直接在github.com上用浏览器对文档的源文件进行编辑。 
 
 第二步： 选择翻译任务
 --------------------
