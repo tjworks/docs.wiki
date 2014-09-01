@@ -5,7 +5,7 @@
 第一步： Clone 项目
 --------------------
 
-**如果你选择在Github网站上直接编辑文件进行翻译，你可以跳过这一步**
+**!! 如果你选择在Github网站上直接编辑文件进行翻译，你可以跳过这一步**
 
 MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的文档是基于Markup语言reStructuredText格式编写的。最方便的办法就是把Github的项目拉到本地，对那些reST文本文件进行直接修改。在这里我们假设你已经有github的账号。
 
@@ -86,3 +86,19 @@ restructuredText格式有很多用来表示格式的特殊字符串（Markup）�
   * 在两个 tick 符号之间的内容，如: \`auth\` setting中的“auth”
   * 下划线开头或结尾的单词或短语，如: _manually-create-windows-service
   * 冒号开头的单词或短句， 如: \:program\:\`mongod.exe\` 
+
+
+常见问题
+=================
+
+
+**我在源文件里看到有一些包含文件， 如:**
+
+`\.\. include:: /includes/steps/run-mongodb-on-a-linux-distribution.rst`
+  
+**如何对待这些文件？**
+
+::
+  
+  这个被包含的子文件一般会被多个母页面引用，所以在开始翻译的时候先在QQ群里喊一嗓子，以免别的同学也在翻译这个子文件。这个子文件可以通过加上一个前缀来定位到。在Github网页上，加上这个前缀： https://github.com/tjworks/docs/blob/master_cn/source/ 就可以。如果找不到该对应文件，请通知群主或管理员。
+
