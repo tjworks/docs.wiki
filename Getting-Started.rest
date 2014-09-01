@@ -5,7 +5,7 @@
 第一步： Clone 项目
 --------------------
 
-如果你选择在Github网站上直接编辑文件进行翻译，你可以跳过这一步
+**如果你选择在Github网站上直接编辑文件进行翻译，你可以跳过这一步**
 
 MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的文档是基于Markup语言reStructuredText格式编写的。最方便的办法就是把Github的项目拉到本地，对那些reST文本文件进行直接修改。在这里我们假设你已经有github的账号。
 
@@ -52,15 +52,23 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
     - 你也可以复制文本到一些在线编辑器进行预览，如 http://rst.ninjs.org/
     - 如果安装了本地生成环境，则使用make html在本地生成最终文档并预览效果。这个是最准确的办法但是也最麻烦
 
-  * 用Github客户端或命令行commit到Github服务器
+  * 用Github客户端或命令行commit到Github服务器。 IMPORTANT：请在Commit的时候提供一个简短的对所做修改的概括的message，并包括Issue #, 如：
+
+     * Issue #20395: Completed translation
+     * Issue #20388: Fixed typo
+     * Issue #20398: Changed translation for word Sharding
+ 
 
 4. 场景B： 直接在浏览器编辑，适用于没有Github客户端或者快速地做一些很小的修改
  
   * 点击“编辑” （右上方小笔图标）
   * 把修改过的文件文本复制到一个支持restructuredText的工具或者网站进行预览（如 http://rst.ninjs.org)
-  * 预览完后保存修改（这个将自动提交到Github服务器）
- 
+  * 预览完后保存修改。IMPORTANT：请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
 
+    * Issue #20395: Completed translation
+    * Issue #20388: Fixed typo
+    * Issue #20398: Changed translation for word Sharding
+ 
 5. 到github里面加上一个“translated”标签，用来标记这个文章可以进行到下一步审稿。
  
 
