@@ -53,7 +53,7 @@ https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+label%3Aneed-trans
 
   * 用Github客户端或命令行commit到Github服务器
 
-4. 场景B： 适用于没有Github客户端或者快速地做一些很小的修改
+4. 场景B： 直接在浏览器编辑，适用于没有Github客户端或者快速地做一些很小的修改
  
   * 点击“编辑” （右上方小笔图标）
   * 把修改过的文件文本复制到一个支持restructuredText的工具或者网站进行预览（如 http://rst.ninjs.org)
