@@ -5,6 +5,15 @@ Ubuntu 14.04
 安装MongoDB文档工具
 ------------------
 
+
+Add following line to ``/etc/python2.7/sitecustomze.py``
+::
+
+  import sys
+  reload(sys)
+  sys.setdefaultencoding('utf-8')
+
+Install doc tools
 ::
 
   sudo apt-get update
@@ -12,6 +21,7 @@ Ubuntu 14.04
   sudo pip install droopy fabric
   sudo apt-get install git
   sudo pip install giza
+
 
   git clone https://github.com/tjworks/docs
   python bootstrap.py
