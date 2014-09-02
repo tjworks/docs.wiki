@@ -1,4 +1,3 @@
-
  
 	aggregation	聚合
 	aggregation framework	聚合框架
@@ -51,7 +50,7 @@
 	namespace	命名空间
 	natural order	自然顺序
 	ObjectId	对象主键
-	oplog	写库记录
+	oplog	oplog
 	ordered query plan	有序查询方案
 	padding	空间预留
 	padding factor	空间预留系数
