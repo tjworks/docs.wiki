@@ -74,7 +74,7 @@ MongoDB的文档和其软件代码一样是存放在Github上面的。MongoDB的
 
 
 
-如何翻译一个 restructuredText 格式的文本文件
+restructuredText 文本文件编辑须知
 ------------------------------------------------
 
 保留restructredText的Markup
