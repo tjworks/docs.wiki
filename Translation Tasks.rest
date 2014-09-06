@@ -13,6 +13,7 @@
 * Security  57
 
 总共文章数目： 415
+
 Installation
 --------------------------------------
 
@@ -36,7 +37,7 @@ Installation
 
 subotal 18
 
-åˆ›ä¸–ä¸€ä¸‹
+CRUD Operations
 --------------------------------------
 
 * MongoDB CRUD Introduction `core/crud-introduction.html <http://staging.mongoing.com/manual-zh/core/crud-introduction.html>`_ `Issue 35 <https://github.com/tjworks/docs/issues/35>`_
