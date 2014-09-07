@@ -139,8 +139,6 @@ English Page:  这个是官方文档的英文页面。可以在翻译的时候�
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 PO文件中有一些restructuredText格式用来表示格式或者引用的特殊字符串（Markup）。翻译的时候要注意不要改动这些字符串以保证生成的文档和英文版的格式一致。下面是一些常见的Markup：
 
-  * `==========`
-  * `----------`
   * 在 .. 和 :: 中间的内容， 如: `.. default-domain:: mongodb`
   * 超链接， 如: <http://support.microsoft.com/kb/2731284>
   * 在两个 tick 符号之间的内容，如: \`auth\` setting中的“auth”
@@ -154,20 +152,3 @@ PO文件中有一些restructuredText格式用来表示格式或者引用的特�
 
 一定要在引用两头各留一个空格
 
-常见问题
------------------
-
-**我在源文件里看到有一些包含文件， 如:**
-
-`\.\. include:: /includes/steps/run-mongodb-on-a-linux-distribution.rst`
-  
-**如何对待这些文件？**
-
-::
-  
-  首先被包含的子文件一般会被多个母页面引用，所以在开始翻译的时候先在QQ群里喊一嗓子，以免别的同学也在翻译这个子文件。这个子文件可以通过加上一个前缀来定位到。在Github网页上，加上这个前缀： https://github.com/tjworks/docs/blob/master_cn/source/ 就可以。如果找不到该对应文件，往往是因为一些includes/下子目录是自动生成的。对这种找不着源文件的可以先暂时跳过不翻译。
-
-其他问题
-=============
-
-请参阅 `FAQ <FAQ>`_
