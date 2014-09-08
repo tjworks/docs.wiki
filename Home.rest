@@ -76,19 +76,14 @@ MongoDB 中文文档翻译工作组
 第一步： 选择任务
 --------------------
 
-在 `Translation Tasks <./Translation-Tasks>`_ 页面上面列出了MongoDB文档的11个章节的所有415个页面的标题。每一个页面在Github的Issues里面有一个对应的工单（Issue）。在你找到你刚兴趣的任务以后，点击标题右边的 "Issues xxx"连接， 如下：
-
-**Data Models**
-
-    * Data Modeling Introduction `core/data-modeling-introduction.html <http://staging.mongoing.com/manual-zh/core/data-modeling-introduction.html>`_ `Issue 68 <https://github.com/tjworks/docs/issues/68>`_
-    * Data Modeling Concepts `core/data-models.html <http://staging.mongoing.com/manual-zh/core/data-models.html>`_ `Issue 69 <https://github.com/tjworks/docs/issues/69>`_
+在 `Translation Tasks <./Translation-Tasks>`_ 页面上面列出了MongoDB文档的11个章节的所有415个页面的标题。每一个页面在Github的Issues里面有一个对应的工单（Issue）。在你找到你刚兴趣的任务以后，点击标题右边的 "Issues xxx"连接。
 
 打开Issue xxx连接的页面以后, 查看右侧工具栏的 "assignee"。如果assignee的值是"No one assigned"，说明目前为止还没有人领这个任务。你可以点击Assignee下拉菜单指定给你自己。这样可以防止几个人翻译同一片文章。
 
 另外如果你熟悉Github Issues的界面，可以直接前往Issues List页面搜索所有尚未被领取的任务。
 
-  * `需要翻译的任务工单 <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
-  * `所有需要翻译的工单 <https://github.com/tjworks/docs/issues>`_
+  * `尚未指定翻译者的工单 <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
+  * `所有工单 <https://github.com/tjworks/docs/issues>`_
  
  
 
@@ -98,7 +93,9 @@ MongoDB 中文文档翻译工作组
 每个工单里面有三个URL，如下：
 
     PO File: https://github.com/tjworks/docs/blob/master/locale/zh/LC_MESSAGES/release-notes/drivers-write-concern.po
+
     Chinese Page: http://staging.mongoing.com/manual-zh/release-notes/drivers-write-concern.html
+
     English Page: http://docs.mongodb.org/manual/release-notes/drivers-write-concern
 
 PO 文件就是需要翻译的源文件。你可以点击链接，在Github.com上看到源文件并用页面上的编辑功能在线进行翻译。
@@ -118,22 +115,45 @@ English Page:  这个是官方文档的英文页面。可以在翻译的时候�
   * 保存修改。IMPORTANT：请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
 
     * Issue #100: Completed translation
-    * Issue #100: Fixed typo
-    * Issue #100: Changed translation for word Sharding
  
-  * 过几分钟后去中文网站上预览你的修改。
-  * 到github里面加上一个“translated”标签，用来标记这个文章可以进行到下一步审稿。
+  * 过5分钟后去中文网站上预览你的修改。
+  * 把你的工单加上一个“translated”标签，用来标记这个文章可以进行到下一步审稿。
  
 
 
 
 翻译PO文件须知
 ------------------------------------------------
+* 以 # 开头的是注释行，请勿做任何改动。翻译时请忽略。
+* PO 文件由多个 msgid/msgstr 组成。msgid就是英文原文，不要对其做任何改动。把中文翻译放在msgstr里面。如：
 
+::
+
+    # bdb3f48a089b4392bb14128e57e34bc9
+    #: ../source/core/data-model-design.txt:5
+    msgid "Data Model Design"
+    msgstr "数据模型设计"
+
+* 翻译段落需要分行的时候，段落的分行必须紧接着 msgstr "" 之后，每一行以英文双引号开始和结尾：
+
+::
+
+        # 94fe841ab23f41b6a43915a52482af9f
+	#: ../source/core/data-model-design.txt:19
+	msgid ""
+	"With MongoDB, you may embed related data in a single structure or document. "
+	"These schema are generally known as \"denormalized\" models, and take "
+	"advantage of MongoDB's rich documents. Consider the following diagram:"
+	msgstr ""
+	"在MongoDB里面，你可以把相关的数据包括在一个单个的结构或者文档下面。"
+	"这样的数据模式也叫做 \"非规范化\" 模式，它充分利用了MongoDB的灵活文档格式的功能。"
+	"以下图为例："
 
 使用中文标点符号
 ~~~~~~~~~~~~~~~
-英文的句点和逗号，请转换成中文输入状态下的句号和逗号。
+
+* 双引号请统一用英文半角格式。
+* 句点和逗号，请使用中文全角格式。
 
 保留restructredText的Markup
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
