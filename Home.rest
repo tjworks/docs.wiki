@@ -32,7 +32,7 @@ MongoDB 中文文档翻译工作组
 - 申请加入QQ群 201425357
 - 在QQ群里提供你的Github账号，如没有请到 github.com注册一个。
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
-- 参考下面`翻译流程 <Getting-Started>`_
+- 阅读下面翻译流程
 
 对翻译人员的要求
 ===================
@@ -66,8 +66,7 @@ MongoDB 中文文档翻译工作组
 #) 【翻译者】如审稿后有修改，则回到步骤2
 #) 【审稿者】在任务Issue上加标签 **reviewed** ，并Close Issue，任务完成
 
-每个步骤的具体信息请参考 `新手须知 <./Getting-Started>`_
-
+ 
 
 
 具体操作流程
