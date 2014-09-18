@@ -124,7 +124,7 @@ English Page:  这个是官方文档的英文页面。可以在翻译的时候�
 
    http://poedit.net/download
 
-
+请注意随时参考 `Glossary <./Gloassary>`_ 页面，对常用名词要使用统一的翻译。
 
 直接翻译PO文件须知（不使用PO文件编辑器）
 ------------------------------------------------
@@ -175,4 +175,3 @@ PO文件中有一些restructuredText格式用来表示格式或者引用的特�
      请参见 :ref:`security-port-numbers` 。
 
 一定要在引用两头各留一个空格
-
