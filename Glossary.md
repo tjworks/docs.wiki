@@ -1,7 +1,7 @@
  
 	aggregation	聚合
 	aggregation framework	聚合框架
-	arbiter	投票机
+	arbiter	投票节点
 	B-tree	B树
 	balancer	平衡器
 	BSON	BSON
@@ -65,7 +65,7 @@
 	primary key	主键
 	primary shard	主分片
 	priority	优先级
-	projection	投射
+	projection	映射
 	query	查询
 	query optimizer	查询优化器
 	RDBMS	关系数据库管理系统
