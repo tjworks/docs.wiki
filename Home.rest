@@ -25,6 +25,7 @@ MongoDB 中文文档翻译工作组
 * ShiNgo
 * 杭州
 * Cyrus
+* eshujiushiwo
 
 
 如何参与
