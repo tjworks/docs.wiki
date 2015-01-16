@@ -6,7 +6,7 @@
 	balancer	平衡器
 	BSON	BSON
 	CAP Theorem	CAP 定理
-	capped collection	封顶集合
+	capped collection	固定集合
 	chunk	数据段（在分片环境）
 	cluster	集群
 	collection	集合
