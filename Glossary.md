@@ -81,6 +81,7 @@
 	replication lag	复制延迟
 	resident memory	常驻内存
 	rollback	回滚
+	runtime variable 运行变量
 	secondary	从节点
 	secondary index	 辅助索引
 	set name	复制集名字
