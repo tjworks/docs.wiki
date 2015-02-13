@@ -2,6 +2,8 @@
 	aggregation	聚合
 	aggregation framework	聚合框架
 	arbiter	投票节点
+	authentication 认证
+	authorization 授权
 	B-tree	B树
 	balancer	平衡器
 	BSON	BSON
