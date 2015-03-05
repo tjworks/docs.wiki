@@ -26,7 +26,7 @@
 	diagnostic log	诊断日志
 	document	文档
 	dot notation	点符号
-	draining	 排干
+	draining	 清空
 	driver	驱动
 	election	选举
 	eventual consistency	最终一致性
