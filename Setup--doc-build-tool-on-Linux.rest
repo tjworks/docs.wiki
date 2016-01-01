@@ -59,6 +59,8 @@ The current build process may halt if there is an error in the PO file. When tha
    ``curl localhost:8001``
 3. Check ~/flask-github-webhook/flask.log for errors. You might find something like this::
 
+::
+
 ``
 INFO:giza.content.examples:wrote example: /home/ubuntu/docs/build/master/source/includes/examples/example-gs-remove.rst
 Traceback (most recent call last):
@@ -96,6 +98,7 @@ make: *** [html-zh] Error 1
 
   If you see this error, this most likely means there is a PO file with invalid format. You can then look for error string "Syntax error in po file" in the earlier log, like this:
 
+::
 
 ``locale/zh/LC_MESSAGES/tutorial/manage-mongodb-processes.po
 
