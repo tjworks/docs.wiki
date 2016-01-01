@@ -35,3 +35,16 @@ Web服务器
   sudo apt-get install apache2
   sudo ln -s ~/docs/build/master_cn/html /var/www/html/manual
   sudo /etc/init.d/apache2 restart
+
+
+Setup auto build using flask webhook
+-------------------------------------
+
+:: 
+  
+     git clone https://github.com/razius/flask-github-webhook.git
+     cd flask-github-webhook
+     sudo pip install -r requirements.txt 
+     # edit index.py
+     python index.py 8001
+     nohup python index.py 8001 > flask.log &
