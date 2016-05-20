@@ -10,13 +10,14 @@ MongoDB 中文文档翻译工作组
 
 项目成员
 ===============
+MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成员有直接提交权限，并且负责对普通成员提交的pull request进行审核的工作。
 
-**组织者**
+**核心组成员**
 
-* @tjworks
-* @xbsura
-* @littlesleep
-
+* tjworks TJ Tang
+* @xbsura 肖贝贝
+* eshujiushiwo
+* 
 **成员**
 
 * Dr. J
@@ -25,8 +26,9 @@ MongoDB 中文文档翻译工作组
 * ShiNgo
 * 杭州
 * Cyrus
-* eshujiushiwo
+
 * 小耗子杰瑞
+
 
 如何参与
 ===============
@@ -34,6 +36,9 @@ MongoDB 中文文档翻译工作组
 - 在QQ群里提供你的Github账号，如没有请到 github.com注册一个。
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 阅读下面翻译流程
+
+如何成为核心组成员
+=================
 
 对翻译人员的要求
 ===================
