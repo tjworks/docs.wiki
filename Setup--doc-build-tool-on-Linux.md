@@ -1,50 +1,50 @@
-Ubuntu 14.04
-=========================================
-如果不出意外，下述命令就可以完成文档工具在Ubuntu 14.04上面的安装：
+MongoDB Doc Transalation
 
-安装MongoDB文档工具
-------------------
+## 服务器选型
+建议使用Ubuntu 14.04， 4 core以上 （build 很花时间）
 
 
-Add following line to ``/etc/python2.7/sitecustomze.py``
-::
-
-  import sys
-  reload(sys)
-  sys.setdefaultencoding('utf-8')
-
-Install doc tools
-::
-
-  sudo apt-get update
-  sudo apt-get install python-sphinx python-yaml python-argparse inkscape python-pip  
-  sudo pip install droopy fabric
-  sudo apt-get install git
-  sudo pip install giza
+## 安装MongoDB文档工具
 
 
-  git clone https://github.com/tjworks/docs
-  python bootstrap.py
-  make html
+### 1. 系统编码设置
+Add following line to **/etc/python2.7/sitecustomze.py**
+
+	import sys
+	reload(sys)
+	sys.setdefaultencoding('utf-8')
+
+### 2. 安装编译工具
+
+	sudo apt-get update
+	sudo apt-get install python-sphinx python-yaml python-argparse inkscape python-pip  
+	sudo pip install droopy fabric
+	sudo apt-get install git
+	sudo pip install giza
+	
+	
+	git clone https://github.com/tjworks/docs
+	python bootstrap.py
+
+### 3. 编译英文文档
+	
+	make html
 
 Note:
   pip show requests
   sudo pip install requests==2.6.0
 
-Web服务器
----------
+## 关于Web服务器
 
-::
+我们需要一个web服务器来服务生成好的文档页面
+	
+	sudo apt-get install apache2
+	sudo ln -s ~/docs/build/master_cn/html /var/www/html/manual
+	sudo /etc/init.d/apache2 restart
 
-  sudo apt-get install apache2
-  sudo ln -s ~/docs/build/master_cn/html /var/www/html/manual
-  sudo /etc/init.d/apache2 restart
 
+## Setup auto build using flask webhook
 
-Setup auto build using flask webhook
--------------------------------------
-
-:: 
   
      git clone https://github.com/razius/flask-github-webhook.git
      cd flask-github-webhook
@@ -53,7 +53,9 @@ Setup auto build using flask webhook
      # start flask daemon on port 8081
      nohup python index.py 8001 > flask.log &
 
-Fix build error caused by invalid PO file
+## 常见问题
+
+#### Fix build error caused by invalid PO file
 -------------------------------------------
 
 The current build process may halt if there is an error in the PO file. When that happens, the error message does not indicate what exactly is wrong. If you suspect the build process is not working, use following process to diagnose:
@@ -121,3 +123,14 @@ If you see this error, this most likely means there is a PO file with invalid fo
   IOError: Syntax error in po file (line 254)
  
 Above error message indicates there is an error in line 254 of ``manage-mongodb-processes.po`` file. Fix it in local repo, commit & push it to github and it should(hopefully) resume the auto-build process. 
+
+
+
+
+
+cd ~
+git clone git@github.com:tjworks/docs
+cd build/
+mv docs-tools docs-tools-backup
+ git clone git@github.com:tjworks/docs-tools
+cd ~/docs
