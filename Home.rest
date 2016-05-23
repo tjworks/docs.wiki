@@ -19,12 +19,10 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 * eshujiushiwo 周李洋
 * yingmin 周颖敏
 * yaoxing 张耀星
-* 
 
 **普通组成员**
 
 * yexingzhe
-* 
 
 如何参与
 ===============
@@ -32,10 +30,6 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 - 在QQ群里提供你的Github账号，如没有请到 github.com注册一个。
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 阅读下面翻译流程
-
-如何成为核心组成员
-=================
-xxx
 
 
 对翻译人员的要求
@@ -54,77 +48,54 @@ xxx
 - MongoDB中文官方社区VIP
 - MongoDB公司纪念品
 
-** 核心组成员额外福利：**
+**核心组成员额外福利：**
 
-   * MongoDB Masters 推荐
-   * MongoDB官方认证费用减免申请（150美元）
-   * MongoDB中国大会特邀嘉宾（特殊贡献者提供差旅费）
+- MongoDB Masters 推荐
+- MongoDB官方认证费用减免申请（150美元）
+- MongoDB中国大会特邀嘉宾（特殊贡献者提供差旅费）
+
+如何成为核心组成员
+=================
+- 每周翻译并提交文档的篇数不少于4篇
+- 主动申请
 
 翻译流程(new)
 ======================
 
 对未翻译的页面：
 
-#) 浏览到感兴趣的页面
-#) 点击“领任务”
-#) 进到相应Issue 页面（自动创建Issue）
-#) 用comment功能加上： github用户名 正在翻译
-#) 点击“Edit”（会自动Fork）
-#) 在fork里翻译相应PO 文件
-#) 翻译后提交pull request， 等待审核（1-2天）
-#) 审核者：审核文章，如需修改，直接通过pull request通知翻译者
-#) 审核者：如果通过，merge pull request，对issue 添加 翻译完标签
+#) 【翻译者】：浏览到感兴趣的页面（docs.mongoing.com）
+#) 【翻译者】：点击“领任务”
+#) 【翻译者】：进到相应Issue 页面
+#) 【翻译者】：查看这项Issue 的comment，如果没有人正在翻译，则用comment功能加上： （您的github用户名） 正在翻译；否则的话，说明有人正在翻译，请选择其它页面
+#) 【翻译者】：返回感兴趣的页面，点击“Edit”（会自动Fork）
+#) 【翻译者】：在fork里翻译相应PO 文件
+#) 【翻译者】：全部翻译完成后提交pull request， 等待审核（1-2天）
+#) 【审核者】：审核文章，如需修改，直接通过pull request通知翻译者
+#) 【审核者】：如果通过，merge pull request， 并且将会在该Issue 上 添加 **translated**，表示该文章翻译结束
 #) 系统自动生成更新的页面
 
 对已翻译的页面：
 
-#) 浏览到感兴趣的页面
-#) 点击“我要修改”
-#) 在fork里翻译相应PO 文件
-#) 翻译后提交pull request， 等待审核（1-2天）
-#) 审核者：merge pull request
+#) 【翻译者】：浏览到感兴趣的页面
+#) 【翻译者】：点击“我要修改”
+#) 【翻译者】：在fork里翻译相应PO 文件
+#) 【翻译者】：翻译后提交pull request， 等待审核（1-2天）
+#) 【审核者】：merge pull request
 #) 系统自动生成更新的页面
-
-
-
-翻译流程
-======================
-
-翻译者：
-
-#) 【翻译者】在Github上领取翻译任务。一个Github Issue就是一个任务，一个任务通常是一个页面 
-#) 【翻译者】翻译页面所对应的PO文件（一种为国际化设计的文本文件）
-#) 【翻译者】提交PO文件到Github，系统自动Build HTML并推到测试服务器 
-#) 【翻译者】在测试服务器上浏览核对生成的HTML文档
-#) 【翻译者】在任务Issue 上加标签 **translated**，表示该文章翻译结束。
-
-审稿者：
-
-#) 【审稿者】审阅翻译过的文档，如需修改，移除 **translated** 标签并在Issue的comment里注明。
-#) 【翻译者】如审稿后有修改，则回到步骤2
-#) 【审稿者】在任务Issue上加标签 **reviewed** ，并Close Issue，任务完成
-
- 
 
 
 具体操作流程
 ======================
 
-第一步： 选择任务
+第一步： 浏览文档
 --------------------
 
-在 `Translation Tasks <./Translation-Tasks>`_ 页面上面列出了MongoDB文档的11个章节的所有415个页面的标题。每一个页面在Github的Issues里面有一个对应的工单（Issue）。在你找到你刚兴趣的任务以后，点击标题右边的 "Issues xxx"连接。
-
-打开Issue xxx连接的页面以后, 查看右侧工具栏的 "assignee"。如果assignee的值是"No one assigned"，说明目前为止还没有人领这个任务。你可以点击Assignee下拉菜单指定给你自己。这样可以防止几个人翻译同一片文章。
-
-另外如果你熟悉Github Issues的界面，可以直接前往Issues List页面搜索所有尚未被领取的任务。
-
-  * `尚未指定翻译者的工单 <https://github.com/tjworks/docs/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3Aneed-translate>`_
-  * `所有工单 <https://github.com/tjworks/docs/issues>`_
+在 `中文文档网站 <www.docs.mongoing.com>`_ 上浏览相关的页面，遇到自己希望翻译的文章，可点击“领任务”按钮，跳转到相应的Issue界面。
  
  
 
-第二步： 了解任务
+第二步： 了解任务并领取任务
 --------------------
 
 每个工单里面有三个URL，如下：
@@ -135,27 +106,30 @@ xxx
 
     English Page: http://docs.mongodb.org/manual/release-notes/drivers-write-concern
 
-PO 文件就是需要翻译的源文件。你可以点击链接，在Github.com上看到源文件并用页面上的编辑功能在线进行翻译。
 
 Chinese Page： 当你翻译完了并提交了修改后，系统会在几分钟后生成最终的HTML页面。可以用这个页面预览你的翻译成果！
 
 English Page:  这个是官方文档的英文页面。可以在翻译的时候作为一个参考用。  
 
+了解清楚之后，请在该Issue下面直接以下面的格式进行评论：
+
+**（您的github用户名） 正在翻译** 表示该任务已被领取
+
+如果该Issue已经有人在翻译，可以选择其它Issue。
+
+
 第三步 翻译PO文件
 ----------------
 
-你可以直接在浏览器编辑PO文件加上你的翻译过的中文。
+切换回到中文文档网站的页面，点击“Edit”（会自动Fork），在你自己的fork里翻译相应PO 文件
  
-  * 打开PO 文件的链接
-  * 点击“编辑” （右上方小笔图标）
   * 对里面的每一个MSGID，在MSGSTR字段里提供中文翻译
-  * 保存修改。IMPORTANT：请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
+  * 保存修改。IMPORTANT：修改完成后，请在project中发起一个pull request，请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
 
     * Issue #100: Completed translation
  
-  * 过5分钟后去中文网站上预览你的修改。
-  * 把你的工单加上一个“translated”标签，用来标记这个文章可以进行到下一步审稿。
- 
+  * 1-2个工作日内将会由核心组成员对翻译进行审核，如果通过，merge pull request， 并且将会在该Issue 上 添加 **translated**，表示该文章翻译结束
+
 如果你打算翻译不止一篇文章，我们建议你把文档的源代码用Git下载到本地，并用一个PO文件编辑器来进行翻译。使用PO编辑器的好处是可以防止出现一些无意破坏PO格式的情况。
 
 一个不错的PO编辑器：
@@ -212,4 +186,4 @@ PO文件中有一些restructuredText格式用来表示格式或者引用的特�
 
      请参见 :ref:`security-port-numbers` 。
 
-一定要在引用两头各留一个空格
+一定要在引号两头各留一个空格
