@@ -23,11 +23,14 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 **普通组成员**
 
 * yexingzhe
+* henushang
+* jerry-shao
+...
 
 如何参与
 ===============
 - 申请加入QQ群 201425357
-- 在QQ群里提供你的Github账号，如没有请到 github.com注册一个。
+- 在QQ群里提供你的Github账号，如没有请到 github.com注册一个，并将群昵称改为自己的Github账号名
 - 网上签订MongoDB的开源提交者协议 http://www.mongodb.com/legal/contributor-agreement
 - 阅读下面翻译流程
 
@@ -56,9 +59,9 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 
 如何成为核心组成员
 =================
-- 对文档翻译有浓厚的兴趣，每周花在翻译的时间不少于半天
-- 每周翻译并提交文档的篇数不少于4篇
-- 能够保证每周至少一天完成审核文档的工作
+- 对文档翻译有浓厚的兴趣
+- 每周翻译并提交文档的篇数不少于1篇或者每月不少于4篇
+- 参与每周一天文档审核轮值（1-2人）
 - 主动提出申请
 
 翻译流程(new)
@@ -67,12 +70,12 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 对未翻译的页面：
 
 #) 【翻译者】：浏览到感兴趣的页面（docs.mongoing.com）
-#) 【翻译者】：点击“领任务”
+#) 【翻译者】：点击“翻译或纠错本页面”按钮
 #) 【翻译者】：进到相应Issue 页面
 #) 【翻译者】：查看这项Issue 的comment，如果没有人正在翻译，则用comment功能加上： （您的github用户名） 正在翻译；否则的话，说明有人正在翻译，请选择其它页面
 #) 【翻译者】：返回感兴趣的页面，点击“Edit”（会自动Fork）
 #) 【翻译者】：在fork里翻译相应PO 文件
-#) 【翻译者】：全部翻译完成后提交pull request， 等待审核（1-2天）
+#) 【翻译者】：全部翻译完成后提交pull request（建议完整翻译一定数量的文章后，再进行提交）， 等待审核（1-2天）
 #) 【审核者】：审核文章，如需修改，直接通过pull request通知翻译者
 #) 【审核者】：如果通过，merge pull request， 并且将会在该Issue 上 添加 **translated**，表示该文章翻译结束
 #) 系统自动生成更新的页面
@@ -80,7 +83,7 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 对已翻译的页面：
 
 #) 【翻译者】：浏览到感兴趣的页面
-#) 【翻译者】：点击“我要修改”
+#) 【翻译者】：点击“翻译或纠错本页面”按钮
 #) 【翻译者】：在fork里翻译相应PO 文件
 #) 【翻译者】：翻译后提交pull request， 等待审核（1-2天）
 #) 【审核者】：merge pull request
@@ -93,25 +96,23 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 第一步： 浏览文档
 --------------------
 
-在 中文文档网站 (docs.mongoing.com) 上浏览相关的页面，遇到自己希望翻译的文章，可点击“领任务”按钮，跳转到相应的Issue界面。
+在 中文文档网站 (docs.mongoing.com) 上浏览相关的页面，遇到自己希望翻译的文章，可点击“翻译或纠错本页面”按钮，跳转到相应的Issue界面。
  
  
 
 第二步： 了解任务并领取任务
 --------------------
 
-每个工单里面有三个URL，如下：
+每个工单里面有两个URL，如下：
 
     PO File: https://github.com/tjworks/docs/blob/master/locale/zh/LC_MESSAGES/release-notes/drivers-write-concern.po
-
-    Chinese Page: http://staging.mongoing.com/manual-zh/release-notes/drivers-write-concern.html
 
     English Page: http://docs.mongodb.org/manual/release-notes/drivers-write-concern
 
 
-Chinese Page： 当你的翻译提交完成并通过审核之后（1-2个工作日内），系统会自动生成最终的HTML页面。可以用这个页面预览你的翻译成果！
+PO File： 点击该链接则会跳转到相应的PO文件，自动Fork相应文件，您可以直接编辑该文件。
 
-English Page:  这个是官方文档的英文页面。可以在翻译的时候作为一个参考用。  
+English Page:  这个是官方文档的英文页面，可以在翻译的时候作为一个参考用。  
 
 了解清楚之后，请在该Issue下面直接以下面的格式进行评论：
 
