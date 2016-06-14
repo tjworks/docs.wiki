@@ -128,7 +128,7 @@ English Page:  这个是官方文档的英文页面，可以在翻译的时候�
 第三步 翻译PO文件
 ----------------
 
-切换回到中文文档网站的页面，点击“Edit”（会自动Fork），在你自己的fork里翻译相应PO 文件
+点击PO文件的链接，进入到PO页面，点击右上角的“Edit”按钮（会自动Fork），在你自己的fork里翻译相应PO 文件
  
   * 对里面的每一个MSGID，在MSGSTR字段里提供中文翻译
   * 保存修改。IMPORTANT：修改完成后，请在project中发起一个pull request，请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
