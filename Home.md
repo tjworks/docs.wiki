@@ -11,25 +11,6 @@
 ===============
 MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成员有直接提交权限，并且负责对普通成员提交的pull request进行审核的工作。
 
-**核心组成员**
-
-* tjworks TJ Tang
-* xbsura 肖贝贝
-* eshujiushiwo 周李洋
-* yexingzhe
-* xuewolf
-* tomlugen
-* henushang
-* yingmin 周颖敏
-* yaoxing 张耀星
-
-**普通组成员**
-* jerry-shao
-* WandyLau
-* lovesnow1314
-* denglirong
-...
-
 如何参与
 ===============
 - 申请加入QQ群 201425357
@@ -77,12 +58,9 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 * 【翻译者】：进到相应Issue 页面
 * 【翻译者】：查看这项Issue 的comment，如果没有人正在翻译，则用comment功能加上： （您的github用户名） 正在翻译；否则的话，说明有人正在翻译，请选择其它页面
 
-![](http://www.mongoing.com/wp-content/uploads/2016/06/step-3.png)
+
 * 【翻译者】：点击Issue界面上的PO File的链接，进入到github上的PO文件，点击右上角的编辑，会自动fork该项目
 
-![](http://www.mongoing.com/wp-content/uploads/2016/06/step-4.png)
-
-![](http://www.mongoing.com/wp-content/uploads/2016/06/step-5.png)
 * 【翻译者】：在fork里翻译相应PO 文件
 * 【翻译者】：全部翻译完成后提交pull request， 等待审核（1-2天）
 * 【审核者】：审核文章，如需修改，直接通过pull request通知翻译者
@@ -106,8 +84,7 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 --------------------
 
 在 中文文档网站 (docs.mongoing.com) 上浏览相关的页面，遇到自己希望翻译的文章，可点击“翻译或纠错本页面”按钮，跳转到相应的Issue界面。
- 
- 
+  
 
 第二步： 了解任务并领取任务
 --------------------
@@ -126,9 +103,12 @@ English Page:  这个是官方文档的英文页面，可以在翻译的时候�
 了解清楚之后，请在该Issue下面直接以下面的格式进行评论：
 
 **（您的github用户名） 正在翻译** 表示该任务已被领取
-
+![](http://www.mongoing.com/wp-content/uploads/2016/06/step-3.png)
 如果该Issue已经有人在翻译，可以选择其它Issue。
 
+![](http://www.mongoing.com/wp-content/uploads/2016/06/step-4.png)
+
+![](http://www.mongoing.com/wp-content/uploads/2016/06/step-5.png)
 
 第三步 翻译PO文件
 ----------------
@@ -142,13 +122,15 @@ English Page:  这个是官方文档的英文页面，可以在翻译的时候�
  
   * 1-2个工作日内将会由核心组成员对翻译进行审核，如果通过，merge pull request， 并且将会在该Issue 上 添加 **translated**，表示该文章翻译结束
 
+其它
+-----------------
 如果你打算翻译不止一篇文章，我们建议你把文档的源代码用Git下载到本地，并用一个PO文件编辑器来进行翻译。使用PO编辑器的好处是可以防止出现一些无意破坏PO格式的情况。
 
 一个不错的PO编辑器：
 
    http://poedit.net/download
 
-请注意随时参考 `Glossary <./Glossary>`_ 页面，对常用名词要使用统一的翻译。
+请注意随时参考 [Glossary](https://github.com/tjworks/docs/wiki/Glossary) 页面，对常用名词要使用统一的翻译。
 
 直接翻译PO文件须知（不使用PO文件编辑器）
 ------------------------------------------------
