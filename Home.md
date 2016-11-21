@@ -48,34 +48,6 @@ MongoDB翻译成员由两个团队组成：核心组和普通组。核心组成�
 - 及时完成审稿任务
 - 主动提出申请
 
-翻译流程(new)
-======================
-
-对未翻译的页面：
-
-* 【翻译者】：浏览到感兴趣的页面（docs.mongoing.com）
-* 【翻译者】：点击“翻译或纠错本页面”按钮
-* 【翻译者】：进到相应Issue 页面
-* 【翻译者】：查看这项Issue 的comment，如果没有人正在翻译，则用comment功能加上： （您的github用户名） 正在翻译；否则的话，说明有人正在翻译，请选择其它页面
-
-
-* 【翻译者】：点击Issue界面上的PO File的链接，进入到github上的PO文件，点击右上角的编辑，会自动fork该项目
-
-* 【翻译者】：在fork里翻译相应PO 文件
-* 【翻译者】：全部翻译完成后提交pull request， 等待审核（1-2天）
-* 【审核者】：审核文章，如需修改，直接通过pull request通知翻译者
-* 【审核者】：如果通过，merge pull request， 并且将会在该Issue 上 添加 **translated**，表示该文章翻译结束
-* 系统自动生成更新的页面
-
-对已翻译的页面：
-
-* 【翻译者】：浏览到感兴趣的页面
-* 【翻译者】：点击“翻译或纠错本页面”按钮
-* 【翻译者】：在fork里翻译相应PO 文件
-* 【翻译者】：翻译后提交pull request， 等待审核（1-2天）
-* 【审核者】：merge pull request
-* 系统自动生成更新的页面
-
 
 具体操作流程
 ======================
@@ -106,15 +78,16 @@ English Page:  这个是官方文档的英文页面，可以在翻译的时候�
 ![](http://www.mongoing.com/wp-content/uploads/2016/06/step-3.png)
 如果该Issue已经有人在翻译，可以选择其它Issue。
 
-![](http://www.mongoing.com/wp-content/uploads/2016/06/step-4.png)
-
-![](http://www.mongoing.com/wp-content/uploads/2016/06/step-5.png)
 
 第三步 翻译PO文件
 ----------------
 
 点击PO文件的链接，进入到PO页面，点击右上角的“Edit”按钮（会自动Fork），在你自己的fork里翻译相应PO 文件
- 
+
+![](http://www.mongoing.com/wp-content/uploads/2016/06/step-4.png)
+
+![](http://www.mongoing.com/wp-content/uploads/2016/06/step-5.png) 
+
   * 对里面的每一个MSGID，在MSGSTR字段里提供中文翻译
   * 保存修改。IMPORTANT：修改完成后，请在project中发起一个pull request，请在Commit changes的表单字段输入一个简短的对所做修改的概括，并包括Issue #, 如：
 
